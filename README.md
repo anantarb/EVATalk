@@ -6,7 +6,7 @@ Official code for **"EVATalk: Accurate and Diverse Speech-driven 3D Facial Anima
 
 <sup>1</sup>Bielefeld University &nbsp; <sup>2</sup>MPI for Informatics, SIC &nbsp; <sup>3</sup>The University of Tokyo
 
-[Project page](https://anantarb.github.io/evatalk/) | [Video](https://youtu.be/upyS3A-0w3g)
+[Paper (arXiv)](https://arxiv.org/abs/2612.11716) | [Project page](https://anantarb.github.io/evatalk/) | [Video](https://youtu.be/upyS3A-0w3g)
 
 ## Code coming soon
 
@@ -20,7 +20,7 @@ We are preparing the code for release. In the meantime, please visit the [projec
              Synthesis with Empirical Variational Autoencoders},
   author  = {Bhattarai, Ananta R. and Rhodin, Helge and Golyanik, Vladislav
              and Shiohara, Kaede},
-  journal = {arXiv},
+  journal = {arXiv preprint arXiv:2612.11716},
   year    = {2026}
 }
 ```
